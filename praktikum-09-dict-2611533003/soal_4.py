@@ -1,5 +1,5 @@
-class_list = input().split()
-submitted = set(input().split())
+class_list = input("Class list: ").split()
+submitted = set(input("Submitted: ").split())
 
 not_submitted = set(class_list) - submitted
 
